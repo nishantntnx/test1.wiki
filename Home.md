@@ -22,5 +22,5 @@ list5
 
 <img width="199" height="72" alt="image" src="https://github.com/user-attachments/assets/76792bea-e7d9-4ccc-a261-43ae38d92756" />
 
-
+requirements.txt
 
