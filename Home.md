@@ -1,3 +1,7 @@
+# Table of contents
+* [lets go to heading 1](#this-is-a-heading)
+
+
 Welcome to the test1 wiki!
 
 
